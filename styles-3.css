@@ -1,0 +1,428 @@
+/* ===== Section 7: 先生紹介 ===== */
+.section-teacher {
+  background: var(--color-bg-warm);
+  padding: var(--space-section) 0;
+  position: relative;
+}
+.teacher-grid {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 80px;
+  align-items: start;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.teacher-photo-wrap {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  background: var(--color-bg-deep);
+  overflow: hidden;
+}
+.teacher-photo-wrap img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+}
+.teacher-photo-wrap .frame-corner {
+  position: absolute;
+  width: 28px; height: 28px;
+  border: 1px solid var(--color-gold);
+}
+.teacher-photo-wrap .frame-corner.tr { top: -10px; right: -10px; border-left: none; border-bottom: none; }
+.teacher-photo-wrap .frame-corner.bl { bottom: -10px; left: -10px; border-right: none; border-top: none; }
+.teacher-meta {
+  margin-top: 20px;
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+  border-top: 1px solid var(--color-line);
+  padding-top: 20px;
+}
+.teacher-meta .label {
+  font-family: var(--font-en);
+  font-size: 11px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+.teacher-meta .name {
+  font-family: var(--font-serif);
+  font-size: 14px;
+  letter-spacing: 0.16em;
+  color: var(--color-text-mute);
+}
+.teacher-info .section-label { margin-bottom: 28px; }
+.teacher-info h2 {
+  font-size: 36px;
+  line-height: 1.7;
+  letter-spacing: 0.1em;
+  margin-bottom: 32px;
+}
+.teacher-name {
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+  margin-bottom: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--color-line);
+}
+.teacher-name .name-jp {
+  font-family: var(--font-serif);
+  font-size: 26px;
+  letter-spacing: 0.1em;
+  color: var(--color-navy);
+}
+.teacher-name .name-reading {
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  color: var(--color-text-mute);
+}
+.teacher-role {
+  font-family: var(--font-en);
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  color: var(--color-gold);
+  margin-bottom: 28px;
+}
+.teacher-bio p {
+  font-size: 14.5px;
+  line-height: 2.05;
+  letter-spacing: 0.06em;
+  margin-bottom: 18px;
+}
+.teacher-quote {
+  margin-top: 44px;
+  padding: 32px 36px;
+  background: var(--color-bg);
+  border-left: 2px solid var(--color-gold);
+  position: relative;
+}
+.teacher-quote::before {
+  content: "";
+  position: absolute;
+  left: 24px; top: -10px;
+  width: 36px; height: 18px;
+  background: url(assets/14_decor_quote_navy.png) no-repeat left center / contain;
+}
+.teacher-quote p {
+  font-family: var(--font-serif);
+  font-size: 15px;
+  line-height: 2;
+  letter-spacing: 0.08em;
+  color: var(--color-navy);
+  margin-bottom: 14px;
+}
+.teacher-quote p:last-child { margin-bottom: 0; }
+
+/* ===== Section 8: 保護者の声 ===== */
+.section-voices {
+  background: var(--color-bg);
+  padding: var(--space-section) 0;
+}
+.voices-head { text-align: center; margin-bottom: 80px; }
+.voices-head .section-label { justify-content: center; margin-bottom: 28px; }
+.voices-head h2 {
+  font-size: 38px;
+  line-height: 1.65;
+  letter-spacing: 0.1em;
+}
+.voices-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.voice-card {
+  background: #fff;
+  border: 1px solid var(--color-line-soft);
+  padding: 44px 40px 40px;
+  position: relative;
+  transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease);
+}
+.voice-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px -20px rgba(31, 40, 69, 0.16);
+}
+.voice-card .qmark {
+  font-family: var(--font-en);
+  font-size: 64px;
+  font-weight: 600;
+  color: var(--color-gold);
+  line-height: 0.6;
+  margin-bottom: 16px;
+  opacity: 0.85;
+}
+.voice-card p {
+  font-family: var(--font-serif);
+  font-size: 15px;
+  line-height: 2.1;
+  letter-spacing: 0.08em;
+  color: var(--color-navy);
+  margin-bottom: 32px;
+}
+.voice-meta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-top: 24px;
+  border-top: 1px solid var(--color-line);
+}
+.voice-avatar {
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  background: var(--color-bg-deep);
+  flex-shrink: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-serif);
+  font-size: 14px;
+  color: var(--color-navy);
+  letter-spacing: 0.05em;
+}
+.voice-meta .who {
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  color: var(--color-text-mute);
+}
+
+/* ===== Section 9: FAQ ===== */
+.section-faq {
+  background: var(--color-bg-warm);
+  padding: var(--space-section) 0;
+}
+.faq-head { text-align: center; margin-bottom: 72px; }
+.faq-head .section-label { justify-content: center; margin-bottom: 28px; }
+.faq-head h2 {
+  font-size: 38px;
+  line-height: 1.65;
+  letter-spacing: 0.1em;
+}
+.faq-list {
+  max-width: 880px;
+  margin: 0 auto;
+}
+.faq-item {
+  border-bottom: 1px solid var(--color-line);
+}
+.faq-item:first-child { border-top: 1px solid var(--color-line); }
+.faq-q {
+  display: grid;
+  grid-template-columns: 64px 1fr 32px;
+  gap: 24px;
+  align-items: baseline;
+  padding: 28px 0;
+  cursor: pointer;
+  user-select: none;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+}
+.faq-q .qmark {
+  font-family: var(--font-en);
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--color-gold);
+  letter-spacing: 0.1em;
+}
+.faq-q .qtext {
+  font-family: var(--font-serif);
+  font-size: 17px;
+  line-height: 1.75;
+  letter-spacing: 0.1em;
+  color: var(--color-navy);
+}
+.faq-q .toggle {
+  width: 16px; height: 16px;
+  position: relative;
+  justify-self: end;
+  align-self: center;
+}
+.faq-q .toggle::before,
+.faq-q .toggle::after {
+  content: "";
+  position: absolute;
+  left: 50%; top: 50%;
+  background: var(--color-navy);
+  transition: transform 0.3s var(--ease), opacity 0.3s var(--ease);
+}
+.faq-q .toggle::before {
+  width: 14px; height: 1px;
+  transform: translate(-50%, -50%);
+}
+.faq-q .toggle::after {
+  width: 1px; height: 14px;
+  transform: translate(-50%, -50%);
+}
+.faq-item.open .faq-q .toggle::after { transform: translate(-50%, -50%) rotate(90deg); opacity: 0; }
+.faq-a {
+  display: grid;
+  grid-template-columns: 64px 1fr 32px;
+  gap: 24px;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s var(--ease), padding 0.4s var(--ease);
+}
+.faq-item.open .faq-a {
+  max-height: 600px;
+  padding-bottom: 32px;
+}
+.faq-a .amark {
+  font-family: var(--font-en);
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--color-navy);
+  letter-spacing: 0.1em;
+}
+.faq-a .atext {
+  font-size: 14.5px;
+  line-height: 2.05;
+  letter-spacing: 0.06em;
+  color: var(--color-text);
+}
+
+/* ========================================
+   追加スタイル：100点仕上げ
+   ======================================== */
+
+/* --- #1 ハンバーガーボタン --- */
+.nav-hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 36px; height: 36px;
+  background: none; border: none;
+  cursor: pointer; padding: 4px;
+}
+.nav-hamburger span {
+  display: block;
+  width: 22px; height: 1.5px;
+  background: var(--color-navy);
+  transition: transform 0.3s, opacity 0.3s;
+  transform-origin: center;
+}
+.nav-hamburger.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+.nav-hamburger.open span:nth-child(2) { opacity: 0; }
+.nav-hamburger.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+/* --- ドロワーメニュー --- */
+.nav-drawer {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(250, 248, 244, 0.98);
+  backdrop-filter: blur(12px);
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+.nav-drawer.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+.nav-drawer-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+.drawer-link {
+  font-family: var(--font-serif);
+  font-size: 24px;
+  letter-spacing: 0.18em;
+  color: var(--color-navy);
+  opacity: 0.75;
+  transition: opacity 0.2s;
+}
+.drawer-link:hover { opacity: 1; }
+.drawer-cta {
+  margin-top: 16px;
+  font-family: var(--font-serif);
+  font-size: 15px;
+  letter-spacing: 0.18em;
+  background: var(--color-navy);
+  color: var(--color-bg);
+  padding: 18px 36px;
+  border-radius: 3px;
+  transition: background 0.2s;
+}
+.drawer-cta:hover { background: var(--color-gold); }
+
+/* --- #2 ナビactive状態 --- */
+.nav-links a.active {
+  opacity: 1;
+  color: var(--color-gold);
+}
+
+/* --- #4 FV余白調整（h1改行なし対応） --- */
+.hero-title {
+  font-size: 44px;
+  line-height: 1.65;
+}
+
+/* --- #5 CTAボタン強化 --- */
+.btn-primary {
+  font-size: 15.5px;
+  padding: 24px 36px;
+  box-shadow: 0 4px 24px -8px rgba(31,40,69,0.25);
+}
+.btn-primary:active { transform: translateY(0); box-shadow: none; }
+.btn-primary:hover { box-shadow: 0 8px 32px -8px rgba(193,152,71,0.4); }
+
+/* --- #6 サブCTAリンク --- */
+.sub-cta-link {
+  display: inline-block;
+  margin-top: 32px;
+  font-family: var(--font-serif);
+  font-size: 14px;
+  letter-spacing: 0.16em;
+  color: var(--color-navy);
+  border-bottom: 1px solid var(--color-gold);
+  padding-bottom: 4px;
+  transition: color 0.2s, border-color 0.2s;
+}
+.sub-cta-link:hover { color: var(--color-gold); }
+
+/* --- #7 ボタンpress感 --- */
+.btn-submit:active,
+.nav-cta:active { transform: scale(0.98); }
+
+/* --- #8 問題提起 強調行アクセント --- */
+.problem-emphasis {
+  position: relative;
+  padding-left: 20px;
+}
+.problem-emphasis::after {
+  content: "";
+  position: absolute;
+  left: 0; top: 8px; bottom: 8px;
+  width: 3px;
+  background: var(--color-gold);
+  border-radius: 2px;
+}
+
+/* --- #13 ポートフォリオ注記 --- */
+.footer-portfolio-note {
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  line-height: 2;
+  color: rgba(250, 248, 244, 0.3);
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding-top: 24px;
+  margin-bottom: 20px;
+}
+
+/* --- モバイル対応 --- */
+@media (max-width: 960px) {
+  .nav-hamburger { display: flex; }
+  .nav-cta { display: none; }
+  .nav-drawer { display: flex; }
+}

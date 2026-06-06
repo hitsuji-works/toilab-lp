@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231F2845'/><text x='16' y='22' font-family='serif' font-size='16' font-weight='500' fill='%23C19847' text-anchor='middle'>T</text></svg>">
+<title>トイラボ｜答えを覚える子から、問いを立てる子へ。</title>
+<meta name="description" content="大阪・本町のプログラミング教室「トイラボ」。小学3〜6年生対象。AI時代に必要な「問いを立てる力」を、90分の探究型レッスンで育てます。無料体験受付中。">
+<meta property="og:title" content="トイラボ｜答えを覚える子から、問いを立てる子へ。">
+<meta property="og:description" content="大阪・本町のプログラミング教室。AI時代に必要な「問いを立てる力」を育てます。無料体験受付中。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://toilab-lp.vercel.app">
+<meta property="og:image" content="https://toilab-lp.vercel.app/assets/01_photo_01.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="トイラボ｜答えを覚える子から、問いを立てる子へ。">
+<meta name="twitter:description" content="大阪・本町のプログラミング教室。AI時代に必要な「問いを立てる力」を育てます。">
+<meta name="twitter:image" content="https://toilab-lp.vercel.app/assets/01_photo_01.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles-2.css">
+<link rel="stylesheet" href="styles-3.css">
+</head>
+<body>
+
+<!-- ===== Navigation ===== -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <span class="logo-jp">トイラボ</span>
+      <span class="logo-en">toi-lab</span>
+    </a>
+    <div class="nav-links">
+      <a href="#concept"><span>コンセプト</span></a>
+      <a href="#lesson"><span>レッスン</span></a>
+      <a href="#price"><span>料金</span></a>
+      <a href="#access"><span>アクセス</span></a>
+    </div>
+    <a href="#trial" class="nav-cta">無料体験を予約</a>
+    <button class="nav-hamburger" aria-label="メニューを開く" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="nav-drawer" aria-hidden="true">
+  <div class="nav-drawer-inner">
+    <a href="#concept" class="drawer-link">コンセプト</a>
+    <a href="#lesson" class="drawer-link">レッスン</a>
+    <a href="#price" class="drawer-link">料金</a>
+    <a href="#access" class="drawer-link">アクセス</a>
+    <a href="#trial" class="drawer-cta">無料体験を予約する →</a>
+  </div>
+</div>
+
+<!-- ===== Hero ===== -->
+<section class="hero">
+  <div class="hero-bg-decor">
+    <svg class="deco-q" viewBox="0 0 130 130" xmlns="http://www.w3.org/2000/svg" style="position:absolute; top:60px; right:6%; width:130px; opacity:0.5;">
+      <text x="50%" y="55%" font-family="Noto Serif JP, serif" font-size="180" fill="#C19847" text-anchor="middle" dominant-baseline="middle" font-weight="500" opacity="0.65">?</text>
+    </svg>
+  </div>
+  <div class="container-wide">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <span class="hero-eyebrow">A Programming School in Osaka</span>
+        <h1 class="hero-title">
+          答えを覚える子から、<span class="accent">問いを立てる子へ。</span>
+        </h1>
+        <p class="hero-sub">AIが多くを担う時代に、<br>子ども自身に残しておきたい力がある。</p>
+        <p class="hero-desc">小学3〜6年生のためのプログラミング教室。大阪・本町</p>
+        <div class="hero-cta">
+          <a href="#trial" class="btn-primary">
+            <span>無料体験レッスンを予約する</span>
+            <span class="arrow">→</span>
+          </a>
+          <a href="#concept" class="btn-secondary">
+            <span>コンセプトを読む</span>
+          </a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-item"><span class="trust-check"></span><span>入会金実質無料キャンペーン（6月末まで）</span></div>
+          <div class="trust-item"><span class="trust-check"></span><span>少人数制（最大6名）</span></div>
+          <div class="trust-item"><span class="trust-check"></span><span>体験後の勧誘なし</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <span class="hero-visual-frame"></span>
+        <span class="hero-visual-frame bottom"></span>
+        <div class="hero-quote-card">
+          <div class="q-mark">"</div>
+          <p>「なんで宿題はあるの?」<br>という問いから、<br>3週間の探究が始まった。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Section 2: 問題提起 ===== -->
+<section class="section-pad section-problem" id="problem">
+  <div class="container">
+    <div class="problem-grid">
+      <div class="problem-head">
+        <span class="section-label">A Quiet Doubt<span class="section-label-jp">ある違和感</span></span>
+        <h2 class="serif" style="margin-top: 36px;">
+          学校で習うことと、<br>
+          AIにできることが、<br>
+          重なり始めている。
+        </h2>
+      </div>
+      <div class="problem-body">
+        <p>計算も、要約も、文章も、絵も。<br>ほんの数年で、AIはそのほとんどをできるようになりました。</p>
+        <p>そんなニュースを見ながら、ふと思うことはないでしょうか。<br>うちの子が今、必死に覚えているこの計算は。<br>明日も、5年後も、本当に「その子のもの」になるのだろうか。</p>
+        <div class="problem-emphasis">
+          これからの子どもには、何が必要なんだろう。
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Section 3: コンセプト ===== -->
+<section class="section-pad section-concept" id="concept">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-label">Our Answer</span>
+      <span class="section-label-jp">私たちの答え</span>
+    </div>
+    <div class="concept-grid">
+      <div class="concept-left">
+        <svg class="concept-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+          <circle cx="40" cy="32" r="18" stroke="#1F2845" stroke-width="1.5"/>
+          <path d="M32 32c0-4.4 3.6-8 8-8s8 3.6 8 8c0 3-1.6 5.6-4 7v4h-8v-4c-2.4-1.4-4-4-4-7z" stroke="#1F2845" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M36 51h8M37 55h6" stroke="#C19847" stroke-width="1.5" stroke-linecap="round"/>
+          <circle cx="40" cy="32" r="2" fill="#C19847"/>
+        </svg>
+        <h2 class="serif">「考える」を、<br>子どもに取り戻したい。</h2>
+      </div>
+      <div class="concept-right">
+        <p>AIに任せていいことと、<br>子ども自身がやるべきことは、違うはずです。</p>
+        <p>便利な道具に答えを聞くのは早い。<br>でも、何を問うか、なぜそれが大事なのか——<br>そこは、子ども自身の中から生まれてくるものだと、私たちは考えます。</p>
+        <div class="concept-callout">
+          <h3 class="serif">プログラミングは、本来「考える」時間です。</h3>
+        </div>
+        <p>問題を見つけ、構造を捉え、解き方を選び、形にする。<br>これは、AIが普及しても変わらない、人間の根っこの仕事です。</p>
+        <p>トイラボは、そのプロセスを子どもに体験してもらう場所。<br>コードを書くことを通じて、自分の頭で考える時間を、<br>もう一度、子どもの手に戻したい。</p>
+      </div>
+    </div>
+    <div class="concept-final">
+      <h3>答えを覚える子から、問いを立てる子へ。</h3>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Section 4: 学びの3本柱 ===== -->
+<section class="section-pillars" id="pillars">
+  <div class="container">
+    <div class="pillars-head">
+      <span class="section-label">Three Pillars</span>
+      <span class="section-label-jp">育てる3つの力</span>
+      <h2 class="serif" style="margin-top: 28px;">プログラミングを通じて、<br>3つの力を育てます。</h2>
+    </div>
+    <div class="pillars-grid">
+      <article class="pillar-card">
+        <div class="pillar-num"><span>01</span></div>
+        <svg class="pillar-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <circle cx="32" cy="26" r="14" stroke="#1F2845" stroke-width="1.4"/>
+          <path d="M26 26c0-3.3 2.7-6 6-6s6 2.7 6 6c0 2.3-1.2 4.3-3 5.4V35h-6v-3.6c-1.8-1.1-3-3.1-3-5.4z" stroke="#1F2845" stroke-width="1.4" stroke-linejoin="round"/>
+          <circle cx="32" cy="26" r="1.5" fill="#C19847"/>
+          <path d="M29 40h6M30 43h4" stroke="#C19847" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+        <h3 class="serif"><span>問いを立てる力</span></h3>
+        <p>答えを覚えるのではなく、何を問うべきかを見つける力。教室では毎週、子ども自身が「今週見つけた問い」を持ち寄ります。他の人とは違う、自分だけの問いを持つこと。それが、すべての出発点になります。</p>
+      </article>
+      <article class="pillar-card">
+        <div class="pillar-num"><span>02</span></div>
+        <svg class="pillar-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect x="14" y="20" width="36" height="28" rx="2" stroke="#1F2845" stroke-width="1.4"/>
+          <path d="M22 20v-4M42 20v-4" stroke="#1F2845" stroke-width="1.4" stroke-linecap="round"/>
+          <path d="M20 30h24M20 36h16M20 42h10" stroke="#C19847" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+        <h3 class="serif"><span>つくる力</span></h3>
+        <p>頭の中のアイデアを、コードで形にして、誰かに届ける力。ScratchやPythonで動くものを作ること、それを発表で言葉にすること——「考えたこと」を「届くもの」に変える経験を重ねます。</p>
+      </article>
+      <article class="pillar-card">
+        <div class="pillar-num"><span>03</span></div>
+        <svg class="pillar-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <circle cx="32" cy="32" r="18" stroke="#1F2845" stroke-width="1.4"/>
+          <path d="M32 22v10l6 6" stroke="#C19847" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="32" cy="32" r="2" fill="#1F2845"/>
+        </svg>
+        <h3 class="serif"><span>立ち止まる力</span></h3>
+        <p>すぐに答えを聞かず、自分で考え抜く時間を持つ力。レッスンには、AIや検索を使わない時間があります。分からないまま立ち止まる、その不安と向き合う経験こそ、AI時代に最も希少になっていく力だと、私たちは考えます。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Section 5: レッスンの流れ ===== -->
+<section class="section-flow" id="lesson">
+  <div class="container-wide">
+    <div class="flow-head">
+      <span class="section-label">90 Minutes</span>
+      <span class="section-label-jp">レッスンの90分</span>
+      <h2 class="serif" style="margin-top: 28px;">1コマの中で、何が起きているか。</h2>
+      <p class="flow-lead">トイラボのレッスンは90分。<br>ただプログラミングを教えるだけの時間ではありません。「自分で考える」を体に染み込ませるための、5つの時間でできています。</p>
+    </div>
+    <div class="flow-rail">
+      <div class="flow-grid">
+        <div class="flow-step">
+          <span class="dot"></span>
+          <div class="time">0–10 min</div>
+          <h4 class="serif">問いを<br>持ち寄る</h4>
+          <p>今週、自分が見つけた「問い」を発表します。「なぜ信号は赤・黄・青なのか」「ゲームはどうして飽きないように作られているのか」小さな違和感を、言葉にするところから始まります。</p>
+        </div>
+        <div class="flow-step">
+          <span class="dot"></span>
+          <div class="time">10–30 min</div>
+          <h4 class="serif">自分で考える<br>時間</h4>
+          <p>今日のテーマについて、AIも検索も使わずに考えます。スマートウォッチも、この時間は外します。分からなくても大丈夫。考え続けたという事実が、後で力になります。</p>
+        </div>
+        <div class="flow-step">
+          <span class="dot"></span>
+          <div class="time">30–60 min</div>
+          <h4 class="serif">コードで<br>形にする</h4>
+          <p>ScratchやPythonを使って、考えたことを動くものに変えていきます。ここでは、必要に応じてAIに相談することもあります。道具として使う、その距離感も学びます。</p>
+        </div>
+        <div class="flow-step">
+          <span class="dot"></span>
+          <div class="time">60–80 min</div>
+          <h4 class="serif">発表と対話</h4>
+          <p>作ったものを発表し、他の生徒や先生からの問いを受けます。「なぜそうした?」「他のやり方は考えた?」作ったものより、その背景にある「考え」を言葉にする練習です。</p>
+        </div>
+        <div class="flow-step">
+          <span class="dot"></span>
+          <div class="time">80–90 min</div>
+          <h4 class="serif">次の問いを<br>書く</h4>
+          <p>来週までの宿題は、コードを書くことではありません。「次の問いを見つけてくる」ことです。日常を、問いの種として見る習慣を育てていきます。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Section 6: 教室の特徴 ===== -->
+<section class="section-features" id="features">
+  <div class="container">
+    <div class="features-head">
+      <span class="section-label">Three Differences</span>
+      <span class="section-label-jp">トイラボの3つの特徴</span>
+      <h2 class="serif" style="margin-top: 28px;">他のプログラミング教室と、<br>違うこと。</h2>
+    </div>
+    <div class="features-list">
+      <div class="feature-row">
+        <div class="feature-num">01</div>
+        <div>
+          <h3 class="serif">少人数制（最大6名）</h3>
+          <img src="assets/09_icon_other_01.png" alt="" class="feature-icon" onerror="this.style.display='none'">
+        </div>
+        <p>一人ひとりの「問い」と向き合うために、定員を絞っています。集団授業のスピードについていく必要はありません。自分のペースで深く考える時間を、確保するための仕組みです。</p>
+      </div>
+      <div class="feature-row">
+        <div class="feature-num">02</div>
+        <div>
+          <h3 class="serif">保護者向けAI勉強会あり</h3>
+          <img src="assets/09_icon_other_02.png" alt="" class="feature-icon" onerror="this.style.display='none'">
+        </div>
+        <p>3ヶ月に一度、保護者の方を対象にしたAI勉強会を開いています。家庭で「AIとの付き合い方」を考えるきっかけになるよう、親子で同じ時代を生きる準備を、一緒にしていきます。</p>
+      </div>
+      <div class="feature-row">
+        <div class="feature-num">03</div>
+        <div>
+          <h3 class="serif">発表会で「自分の言葉」を育てる</h3>
+          <img src="assets/09_icon_other_03.png" alt="" class="feature-icon" onerror="this.style.display='none'">
+        </div>
+        <p>半年に一度、自分の作ったものとその背景を発表する場があります。コードを書ける子は他にもいます。でも、自分の考えを言葉にできる子は、そう多くありません。ここを丁寧に育てる場を用意しています。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Section 7: 先生紹介 ===== -->
+<section class="section-teacher" id="teacher">
+  <div class="container">
+    <div class="teacher-grid">
+      <div class="teacher-photo-wrap">
+        <span class="teacher-meta">— Founder / Programmer</span>
+      </div>
+      <div class="teacher-text">
+        <span class="section-label">About the Teacher</span>
+        <span class="section-label-jp">先生について</span>
+        <h2 class="serif" style="margin-top: 28px;">教室を作った人</h2>
+        <div class="teacher-name">
+          <span class="jp">高橋 拓也</span>
+          <span class="ruby">たかはし たくや</span>
+        </div>
+        <div class="teacher-role">トイラボ 主宰 / プログラマー</div>
+        <p class="teacher-bio">
+          大阪市出身。10年間、Web制作とAIプロダクト開発に携わる。<br>
+          個人開発者として複数のサービスを運営する傍ら、<br>
+          2024年から子ども向けプログラミング教育に関わる。<br>
+          2026年、自身の問題意識からトイラボを開校。
+        </p>
+        <div class="teacher-quote">
+          <p>「『なんで?』と聞かれることが、増えました」<br>そう言って通ってくれた保護者の方の言葉が、<br>この教室を続ける理由になっています。</p>
+          <p>子どもが手を止めて考える時間を、<br>大人が大切にできる場所を作りたかった。<br>ぜひ一度、体験に来てください。</p>
+        </div>
+        <a href="#trial" class="sub-cta-link">無料体験レッスンを予約する →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Section 8: 保護者の声 ===== -->
+<section class="section-voices" id="voices">
+  <div class="container">
+    <div class="voices-head">
+      <span class="section-label">Voices from Families</span>
+      <span class="section-label-jp">保護者の声</span>
+      <h2 class="serif" style="margin-top: 28px;">通っているご家庭から</h2>
+    </div>
+    <div class="voices-grid">
+      <article class="voice-card">
+        <div class="voice-quote-mark">"</div>
+        <p class="voice-text">「『なんで?』と聞いてくる回数が、明らかに増えました。最初は答えるのが大変なくらいでしたが、今は私も一緒に考える時間が楽しいです。プログラミングを習わせたつもりが、家族の会話が変わった気がします。」</p>
+        <div class="voice-meta">
+          <div class="voice-avatar" data-initial="母"></div>
+          <div class="voice-author">小4・男の子の母</div>
+        </div>
+      </article>
+      <article class="voice-card">
+        <div class="voice-quote-mark">"</div>
+        <p class="voice-text">「ゲームをやめさせるのに苦労していたのですが、最近は自分でScratchで作る時間の方が長くなりました。作ったものを見せてくれる時の顔が違います。『遊ぶ』から『つくる』への変化を、目の前で見ている感じです。」</p>
+        <div class="voice-meta">
+          <div class="voice-avatar" data-initial="父"></div>
+          <div class="voice-author">小5・女の子の父</div>
+        </div>
+      </article>
+      <article class="voice-card">
+        <div class="voice-quote-mark">"</div>
+        <p class="voice-text">「中学受験を考えていましたが、ここに通い始めてから、子どもが『なんのために勉強するのか』を自分で考えるようになりました。点数のためじゃない学びがあることを、親の方が教えてもらっています。」</p>
+        <div class="voice-meta">
+          <div class="voice-avatar" data-initial="母"></div>
+          <div class="voice-author">小6・男の子の母</div>
+        </div>
+      </article>
+      <article class="voice-card">
+        <div class="voice-quote-mark">"</div>
+        <p class="voice-text">「最初は『AIを使わない時間』があると聞いて少し驚きました。でも、家でもタブレットに頼らず考える時間が増えて、これは大事な力なんだなと実感しています。親の私自身が、考える時間の大切さを思い出しました。」</p>
+        <div class="voice-meta">
+          <div class="voice-avatar" data-initial="母"></div>
+          <div class="voice-author">小3・女の子の母</div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Section 9: FAQ ===== -->
+<section class="section-faq" id="faq">
+  <div class="container">
+    <div class="faq-head">
+      <span class="section-label">FAQ</span>
+      <span class="section-label-jp">よくあるご質問</span>
+      <h2 class="serif" style="margin-top: 28px;">気になるところ、答えます。</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item open">
+        <button class="faq-q" type="button">
+          <span class="marker">Q.</span>
+          <span class="qtext">AI時代に手でプログラミングを学ぶ意味はありますか?</span>
+          <span class="toggle"></span>
+        </button>
+        <div class="faq-a"><span class="amark">A.</span><div class="atext">むしろ、AI時代だからこそ意味があると考えています。AIにコードを書いてもらうにも、「何を作りたいか」「どう考えるか」を自分で持っていなければ、ただ任せて終わってしまいます。プログラミングは、考えを形にするための言語です。その言語を持っていることが、AI時代の地力になります。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span class="marker">Q.</span>
+          <span class="qtext">プログラミング初心者の子でも大丈夫ですか?</span>
+          <span class="toggle"></span>
+        </button>
+        <div class="faq-a"><span class="amark">A.</span><div class="atext">はい、初心者の方が大半です。最初の3ヶ月はScratchで「動かす楽しさ」を体験する期間。タイピングが苦手でも、画面を触って試行錯誤できれば十分始められます。学年やスタート時点の差は、半年後にはほぼ気にならなくなります。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span class="marker">Q.</span>
+          <span class="qtext">親はAIに詳しくないのですが、家庭でフォローが必要ですか?</span>
+          <span class="toggle"></span>
+        </button>
+        <div class="faq-a"><span class="amark">A.</span><div class="atext">ご家庭でのフォローは特に必要ありません。保護者の方が「AIに詳しい」必要はゼロです。むしろ、お子さんが教室で学んだことを家族に説明する時間こそが、本人の理解を深める場になります。保護者向けAI勉強会も用意していますので、ご興味があればぜひ。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span class="marker">Q.</span>
+          <span class="qtext">他のプログラミング教室と何が違いますか?</span>
+          <span class="toggle"></span>
+        </button>
+        <div class="faq-a"><span class="amark">A.</span><div class="atext">一番の違いは「考える時間の長さ」です。多くの教室はカリキュラムを進めることに重点が置かれますが、トイラボでは「立ち止まって考える」「自分の言葉で発表する」時間を意図的に多く取っています。進度より、思考の深さを大切にしたい方に向いています。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span class="marker">Q.</span>
+          <span class="qtext">振替制度はありますか?</span>
+          <span class="toggle"></span>
+        </button>
+        <div class="faq-a"><span class="amark">A.</span><div class="atext">月1回まで、別の曜日への振替が可能です。体調不良などで欠席された場合は、ご連絡いただければ調整いたします。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span class="marker">Q.</span>
+          <span class="qtext">月謝以外に費用はかかりますか?</span>
+          <span class="toggle"></span>
+        </button>
+        <div class="faq-a"><span class="amark">A.</span><div class="atext">入会金11,000円（初回のみ）、教材費月1,100円が必要です。それ以外の追加費用は基本的にありません。発表会や勉強会の参加費もすべて月謝に含まれています。</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Section 10: 料金・コース ===== -->
+<section class="section-price" id="price">
+  <div class="container">
+    <div class="price-head">
+      <span class="section-label">Tuition &amp; Courses</span>
+      <span class="section-label-jp">料金・コース</span>
+      <h2 class="serif" style="margin-top: 28px;">シンプルな2つのコース</h2>
+      <p class="price-lead">学年に応じた2コース。月謝・入会金・教材費以外、追加費用は一切ありません。<br>発表会・保護者勉強会の費用もすべて含んでいます。</p>
+    </div>
+
+    <div class="price-campaign">
+      <span class="badge-en">Campaign</span>
+      <span class="divider"></span>
+      <span class="badge-jp">6月末まで、入会金実質無料キャンペーン実施中</span>
+    </div>
+
+    <div class="price-grid">
+      <article class="price-card">
+        <span class="price-card-tag">Course 01 — Basic</span>
+        <h3 class="serif">小学3-4年生コース</h3>
+        <div class="schedule">月3回 / 90分</div>
+        <div class="price">
+          <span class="label">月謝</span>
+          <span class="num">13,200</span>
+          <span class="unit">円</span>
+        </div>
+        <div class="tax">税込</div>
+        <ul>
+          <li>Scratchを使った基礎プログラミング</li>
+          <li>「問いを立てる」「発表する」習慣づくり</li>
+          <li>少人数制（最大6名）</li>
+        </ul>
+      </article>
+      <article class="price-card">
+        <span class="price-card-tag">Course 02 — Advanced</span>
+        <h3 class="serif">小学5-6年生コース</h3>
+        <div class="schedule">月3回 / 90分</div>
+        <div class="price">
+          <span class="label">月謝</span>
+          <span class="num">14,300</span>
+          <span class="unit">円</span>
+        </div>
+        <div class="tax">税込</div>
+        <ul>
+          <li>Python入門</li>
+          <li>自分のテーマでの作品制作</li>
+          <li>発表会への参加</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="price-common">
+      <div class="price-common-label">Common Items</div>
+      <ul>
+        <li>入会金: 11,000円（初回のみ）</li>
+        <li>教材費: 月1,100円</li>
+        <li>発表会・保護者勉強会の費用は月謝に含む</li>
+      </ul>
+    </div>
+    <div style="text-align:center; margin-top: 56px;">
+      <a href="#trial" class="sub-cta-link">まずは無料体験で確かめてください →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Section 11: アクセス ===== -->
+<section class="section-access" id="access">
+  <div class="container">
+    <div class="access-head">
+      <span class="section-label">Access</span>
+      <span class="section-label-jp">アクセス</span>
+      <h2 class="serif" style="margin-top: 28px;">教室の場所</h2>
+    </div>
+    <div class="access-grid">
+      <div class="access-map">
+        <span class="access-map-pin">— Map</span>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3281.0!2d135.5002!3d34.6863!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000e6f2c3c51c13%3A0x1a5c9b2a3d8e4f5b!2z5pys55S677yM5aSn6Ziq5biC5Lit5aSu5Yy65pys55S6!5e0!3m2!1sja!2sjp!4v1700000000000"
+          width="100%" height="100%"
+          style="border:0; display:block; min-height:320px;"
+          allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="教室の地図">
+        </iframe>
+      </div>
+      <div class="access-info">
+        <div class="row">
+          <div class="label">Address</div>
+          <div class="value">〒541-0054<br>大阪市中央区本町3-4-8<br>本町NKビル 4F</div>
+        </div>
+        <div class="row">
+          <div class="label">Nearest Station</div>
+          <div class="station">Osaka Metro 中央線・四つ橋線「本町駅」より徒歩3分</div>
+          <div class="station">Osaka Metro 御堂筋線「心斎橋駅」より徒歩8分</div>
+        </div>
+        <div class="row">
+          <div class="label">Parking</div>
+          <div class="note">駐輪場あり（無料）<br>近隣にコインパーキングあり</div>
+        </div>
+        <div class="row">
+          <div class="label">For Families</div>
+          <div class="note">保護者の方の送迎エリアは教室前にあります。<br>お子さん一人での通学にも対応しています。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Section 12: 体験レッスン申込 ===== -->
+<section class="section-trial" id="trial">
+  <div class="container">
+    <div class="trial-head">
+      <span class="section-label">Trial Lesson</span>
+      <span class="section-label-jp">体験レッスンのご予約</span>
+      <h2 class="serif" style="margin-top: 28px;">まずは、90分。<br>教室の空気を、感じに来てください。</h2>
+      <p class="trial-lead">体験レッスンでは、実際のレッスンとほぼ同じ流れを体験できます。お子さんの様子と、教室の雰囲気を見ていただいた上で、入会をご検討いただけたらと思います。</p>
+    </div>
+
+    <div class="trial-info">
+      <div class="trial-info-item">
+        <div class="label">Duration</div>
+        <div class="value">90分（保護者同席可）</div>
+      </div>
+      <div class="trial-info-item">
+        <div class="label">Fee</div>
+        <div class="value">無料</div>
+      </div>
+      <div class="trial-info-item">
+        <div class="label">What to Bring</div>
+        <div class="value">特になし（筆記用具は教室で用意）</div>
+      </div>
+    </div>
+
+    <form class="trial-form" onsubmit="event.preventDefault(); alert('体験レッスンのご予約ありがとうございます（デモ）');">
+      <div class="form-row">
+        <div class="form-field">
+          <label>保護者のお名前 <span class="req">必須</span></label>
+          <input type="text" placeholder="山田 花子" required>
+        </div>
+        <div class="form-field">
+          <label>お子さんのお名前 <span class="req">必須</span></label>
+          <input type="text" placeholder="山田 太郎" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label>お子さんの学年 <span class="req">必須</span></label>
+          <select required>
+            <option value="">選択してください</option>
+            <option>小学3年生</option>
+            <option>小学4年生</option>
+            <option>小学5年生</option>
+            <option>小学6年生</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label>電話番号 <span class="req">必須</span></label>
+          <input type="tel" placeholder="090-0000-0000" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label>ご希望日（第1希望） <span class="req">必須</span></label>
+          <input type="date" required>
+        </div>
+        <div class="form-field">
+          <label>ご希望日（第2希望）</label>
+          <input type="date">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field full">
+          <label>連絡先メールアドレス <span class="req">必須</span></label>
+          <input type="email" placeholder="example@toi-lab.school" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field full">
+          <label>体験前に気になっていること（任意）</label>
+          <textarea placeholder="「うちの子は初めてでも大丈夫?」「他の習い事との両立は?」など、何でもお気軽にどうぞ。"></textarea>
+        </div>
+      </div>
+      <button type="submit" class="btn-submit">
+        <span>体験レッスンを予約する</span>
+        <span class="arrow">→</span>
+      </button>
+      <p class="trial-note">ご予約後、2営業日以内に教室から連絡を差し上げます。<br>体験レッスン後の勧誘は一切ありません。</p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <span class="jp">トイラボ</span>
+          <span class="en">toi-lab</span>
+        </div>
+        <p class="footer-tag">答えを覚える子から、<br>問いを立てる子へ。</p>
+        <div class="footer-sns">
+          <a href="#" aria-label="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" aria-label="X">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+          <a href="#" aria-label="LINE">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.070 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Sitemap</h4>
+        <ul>
+          <li><a href="#concept">コンセプト</a></li>
+          <li><a href="#lesson">レッスン</a></li>
+          <li><a href="#price">料金</a></li>
+          <li><a href="#access">アクセス</a></li>
+          <li><a href="#trial">体験予約</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li>〒541-0054</li>
+          <li>大阪市中央区本町3-4-8 本町NKビル4F</li>
+          <li>info@toi-lab.school</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-portfolio-note">
+      ※ このページは架空の教室を題材にしたポートフォリオ作品です。実在する教室・人物とは関係ありません。<br>
+      Built with: HTML / CSS / Vanilla JS — Design &amp; Code by ttdesign
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 TOI-LAB</span>
+      <span>Designed for AI-era kids in Osaka</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// FAQ accordion
+document.querySelectorAll('.faq-q').forEach(btn => {
+  btn.addEventListener('click', () => {
+    btn.parentElement.classList.toggle('open');
+  });
+});
+
+// Hamburger menu
+const hamburger = document.querySelector('.nav-hamburger');
+const drawer = document.querySelector('.nav-drawer');
+hamburger.addEventListener('click', () => {
+  const isOpen = hamburger.classList.toggle('open');
+  hamburger.setAttribute('aria-expanded', isOpen);
+  drawer.classList.toggle('open', isOpen);
+  drawer.setAttribute('aria-hidden', !isOpen);
+  document.body.style.overflow = isOpen ? 'hidden' : '';
+});
+document.querySelectorAll('.drawer-link, .drawer-cta').forEach(link => {
+  link.addEventListener('click', () => {
+    hamburger.classList.remove('open');
+    drawer.classList.remove('open');
+    drawer.setAttribute('aria-hidden', 'true');
+    hamburger.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  });
+});
+
+// Nav active on scroll
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-links a');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      navLinks.forEach(a => {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+      });
+    }
+  });
+}, { rootMargin: '-40% 0px -55% 0px' });
+sections.forEach(s => observer.observe(s));
+
+// Fade-in on scroll (only for cards, not whole sections)
+if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in-view');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll([
+    '.pillar-card', '.voice-card', '.price-card',
+    '.feature-row', '.flow-step',
+    '.concept-grid', '.teacher-grid',
+    '.section-head', '.pillars-head', '.voices-head',
+    '.faq-head', '.price-head', '.access-head',
+    '.access-grid', '.trial-head'
+  ].join(', ')).forEach(el => {
+    el.classList.add('reveal');
+    io.observe(el);
+  });
+}
+</script>
+
+</body>
+</html>
