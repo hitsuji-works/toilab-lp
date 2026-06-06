@@ -409,16 +409,6 @@
 }
 
 /* --- #13 ポートフォリオ注記 --- */
-.footer-portfolio-note {
-  text-align: center;
-  font-size: 11px;
-  letter-spacing: 0.08em;
-  line-height: 2;
-  color: rgba(250, 248, 244, 0.3);
-  border-top: 1px solid rgba(255,255,255,0.08);
-  padding-top: 24px;
-  margin-bottom: 20px;
-}
 
 /* --- モバイル対応 --- */
 @media (max-width: 960px) {
